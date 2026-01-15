@@ -1,17 +1,17 @@
-# 👋 Welcome to my GitHub profile!
+# Welcome to my GitHub profile!
 
 Hi there! I'm **Gabriel**, a Ph.D. student at the **Federal University of Uberlândia (UFU)** 🇧🇷.
 
 I'm passionate about solving complex structural and multi-physics problems using advanced computational tools. My work focuses on:
 
-- 🧠 Finite Element Modeling (FEM)  
-- 🌊 Fluid-Structure Interaction (FSI)  
-- 🚀 High-Performance Computing (HPC)  
-- 🐍 Python-based simulation frameworks
+- Finite Element Modeling (FEM)  
+- Fluid-Structure Interaction (FSI)  
+- High-Performance Computing (HPC)  
+- Python-based simulation frameworks
 
 ---
 
-## 👨‍🔬 About Me
+## About Me
 
 I'm an Aerospace Engineer and currently a Ph.D. student at the **Federal University of Uberlândia (UFU)**, Brazil.
 
