@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel
 
-I'm a Ph.D. student in Mechanical Engineering at the Federal University of Uberlândia (UFU) in Brazil, where I'm part of the Structural Mechanics Laboratory (LMEst).
+I'm a Ph.D. candidate in Mechanical Engineering at the Federal University of Uberlândia (UFU) in Brazil, where I'm part of the Structural Mechanics Laboratory (LMEst).
 
 My research centers on computational mechanics—specifically finite element modeling, fluid-structure interaction, and high-performance computing. I spend most of my time developing and validating numerical methods and simulation tools that help solve complex structural and multi-physics problems.
 
